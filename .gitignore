@@ -16,3 +16,6 @@ work/lvs
 work/gds
 work/drc
 work/xsch
+sim/LELO_EX/results/
+sim/LELO_EX/README.html
+sim/LELO_EX/xdut.spi
